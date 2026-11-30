@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="autogiroGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ea580c"/>
+      <stop offset="100%" stop-color="#f97316"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  <rect width="512" height="512" rx="128" fill="#0f172a"/>
+  <rect x="32" y="32" width="448" height="448" rx="100" fill="url(#autogiroGrad)" filter="url(#shadow)"/>
+  <!-- AutoGiro Automotive Wrench & Gauge Icon -->
+  <g transform="translate(106, 106) scale(0.58)" fill="#ffffff" stroke="#ffffff">
+    <path d="M482.3 192c34.2 0 93.4-70.3 89.2-104.4-4.8-38.6-38.6-43.2-64.8-23.6-21.7 16.3-43.3 35.8-62.8 55.4l-38.6-38.6c19.6-19.6 39.1-41.1 55.4-62.8 19.6-26.2 15-60-23.6-64.8C403-1 332.7 58.2 332.7 92.4c0 17.5 7.4 33.6 19.8 46l-204 204C136 330 119.9 322.6 102.4 322.6 68.2 322.6 9 392.9 13.2 427c4.8 38.6 38.6 43.2 64.8 23.6 21.7-16.3 43.3-35.8 62.8-55.4l38.6 38.6c-19.6 19.6-39.1 41.1-55.4 62.8-19.6 26.2-15 60 23.6 64.8 33.9 4.2 104.2-55.1 104.2-89.2 0-17.5-7.4-33.6-19.8-46l204-204c12.5 12.4 28.5 19.8 46.1 19.8z"/>
+  </g>
+  <circle cx="256" cy="256" r="32" fill="#0f172a"/>
+  <circle cx="256" cy="256" r="16" fill="#f97316"/>
+</svg>

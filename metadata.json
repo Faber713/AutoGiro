@@ -1,0 +1,6 @@
+{
+  "name": "AutoGiro Pós-Venda",
+  "description": "Sistema web de gestão pós-venda, fidelização de clientes e prontuário digital para oficinas mecânicas e mecânicos autônomos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
